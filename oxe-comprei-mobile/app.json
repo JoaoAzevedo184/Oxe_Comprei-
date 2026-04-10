@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Oxe-Comprei",
+    "slug": "Oxe-Comprei-mobile",
+    "android": {
+      "package": "com.seu.pacote",
+      "config": {
+        "googleMaps": {
+          "apiKey": "exemplo de API"
+        }
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "8a2576b1-f09f-4580-a211-1d0f0d33da5f"
+      }
+    }
+  }
+}
